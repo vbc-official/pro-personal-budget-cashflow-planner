@@ -1,0 +1,17 @@
+{
+  "name": "pro-personal-budget-cashflow-planner",
+  "displayName": "Zero-Based Personal Budgeting, Emergency Funds, and Cashflow Tracking (Lập ngân sách cá nhân Zero-Based, quỹ khẩn cấp và quản lý dòng tiền)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-personal-budget-cashflow-planner",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Zero-Based Personal Budgeting, Emergency Funds, and Cashflow Tracking | Lập ngân sách cá nhân Zero-Based, quỹ khẩn cấp và quản lý dòng tiền - Thiết lập ngân sách cá nhân theo phương",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-personal-budget-cashflow-planner (Lập ngân sách cá nhân Zero-Based, quỹ khẩn cấp và quản lý dòng tiền) to my current task",
+    "Validate inputs and checklist for pro-personal-budget-cashflow-planner"
+  ]
+}
